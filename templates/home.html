@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de reservas</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+<body class="container mt-5">
+    
+    <div class="alert alert-primary text-center display-4">
+        Sistema de Reservas
+    </div>
+
+    <div class="alert alert-info text-center">
+        API para Gestión de Reservas de Restaurante
+    </div>
+
+    <div class="mb-4">
+        <a href="http://localhost:5173/" target="_blank" class="btn btn-success btn-lg">Ir a la Aplicación</a>
+        <a href="/admin/" class="btn btn-secondary btn-lg">Panel Admin</a>
+    </div>
+
+
+    <h3 class="mb-3">Endpoints Disponibles</h3>
+
+    <table class="table table-striped table-bordered">
+        <thead class="table-primary">
+            <tr>
+                <th>Servicio</th>
+                <th>URL</th>
+                <th>Acciones</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Frontend (React)</td>
+                <td><code>http://localhost:5173/</code></td>
+                <td>
+                    <a href="http://localhost:5173/" target="_blank" class="btn btn-sm btn-primary">Abrir</a>
+                </td>
+            </tr>
+            <tr>
+                <td>API Reservas</td>
+                <td><code>/api/reservas/</code></td>
+                <td>
+                    <a href="/api/reservas/" class="btn btn-sm btn-primary">Ver API</a>
+                </td>
+            </tr>
+            <tr>
+                <td>API Mesas</td>
+                <td><code>/api/mesas/</code></td>
+                <td>
+                    <a href="/api/mesas/" class="btn btn-sm btn-primary">Ver API</a>
+                </td>
+
+
+                </tr>
+            <tr>
+            <td>API </td>
+                <td><code>/api/token/</code></td>
+                <td>
+                    <a href="/api/token/" class="btn btn-sm btn-primary">Ver API</a>
+                </td>
+                
+
+        </tbody>
+    </table>
+
+
+
+
+    </div>
+
+
+</body>
+</html>
