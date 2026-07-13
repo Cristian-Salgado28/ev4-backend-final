@@ -143,6 +143,7 @@ REST_FRAMEWORK = {
 # CORS
 CORS_ALLOWED_ORIGINS = [
     "http://localhost:5173",
+    "http://20.9.34.189:5173",
     "http://localhost:3000",
 ]
 
